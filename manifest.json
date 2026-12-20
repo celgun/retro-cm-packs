@@ -3,11 +3,11 @@
   "packs": [
     {
       "id": "tr2000",
-      "name": "2000-01: beş lig, İngiltere 1. Lig ve Şampiyonlar Ligi",
-      "version": "0.7.0",
+      "name": "2000-01: beş lig, dört ikinci lig ve Avrupa kupaları",
+      "version": "0.8.0",
       "url": "tr2000.db",
-      "sha256": "01357f73761eafda7c01be90f93f8190f38c0b36d3850ca55e6495ec646ff3b2",
-      "bytes": 1044480,
+      "sha256": "b277ac3499b5570da7424903facac03f730bb3f0f7b76172db8b56658220126d",
+      "bytes": 1470464,
       "schema": 1
     }
   ]
