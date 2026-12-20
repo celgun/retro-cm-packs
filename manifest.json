@@ -3,11 +3,11 @@
   "packs": [
     {
       "id": "tr2000",
-      "name": "Türkiye 1. Lig 2000-01",
-      "version": "0.3.0",
+      "name": "2000-01: beş lig ve Şampiyonlar Ligi",
+      "version": "0.5.0",
       "url": "tr2000.db",
-      "sha256": "c5256905fad301be5f9fe5ec99df91bd1772e21295095875dc48b33c3b712511",
-      "bytes": 221184,
+      "sha256": "6e82fbb66e8578cf7960b0fd6dbdab0da164cd37bccd03fa96ccc47e23e47d19",
+      "bytes": 860160,
       "schema": 1
     }
   ]
