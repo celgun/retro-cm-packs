@@ -4,9 +4,9 @@
     {
       "id": "tr2000",
       "name": "2000-01: beş lig ve Şampiyonlar Ligi",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "url": "tr2000.db",
-      "sha256": "3c55805d193dabab256714abaa51a0d54a14b16909b24844b52999257d7ca7e8",
+      "sha256": "578815e00175b12ee95d754c60a6a341215e6016e1d751e422ede19d937bea3f",
       "bytes": 860160,
       "schema": 1
     }
