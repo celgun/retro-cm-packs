@@ -4,10 +4,10 @@
     {
       "id": "tr2000",
       "name": "2000-01: beş lig, dört ikinci lig ve Avrupa kupaları",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "url": "tr2000.db",
-      "sha256": "b277ac3499b5570da7424903facac03f730bb3f0f7b76172db8b56658220126d",
-      "bytes": 1470464,
+      "sha256": "b2e6ec24ce270488f1ba41bf40ca8dd79729a790f502e2bcfde82d0a363376f4",
+      "bytes": 1564672,
       "schema": 1
     }
   ]
